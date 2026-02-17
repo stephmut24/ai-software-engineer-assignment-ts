@@ -7,6 +7,27 @@ This assignment evaluates your ability to:
 - write focused tests to reproduce a bug,
 - implement a minimal, reviewable fix.
 
+## How to run Tests
+
+### 1) Locally
+
+```bash
+# Install dependencies
+npm install
+
+# Run tests
+npm test
+```
+### 2) With Docker
+
+```bash
+# Build the Docker image
+docker build -t test-ai .
+
+# Run the tests
+docker run test-ai
+```
+
 ## What you will do
 
 ### 1) Dockerfile (required)
